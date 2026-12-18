@@ -1,12 +1,60 @@
-Hi, I'm Nidhi Mahajan
-I build software that helps teams find and protect sensitive data. At PKWARE, I work on both the engineering and the customer implementation side of data privacy.
-Problems I've worked on
-- Masking at scale. I implemented multithreading for Oracle masking tasks so work could run in parallel.
-- Incremental discovery. I worked on detecting changes in IBM Db2 so teams could focus scans on new or updated data.
-- Data governance. I helped integrate PK Protect with Alation to bring sensitive data findings into a catalog that data teams already use.
-What I'm exploring
-How can a classifier tell a birth date from an event timestamp when both use the same format? I'm interested in testing how column names and sample values affect detection accuracy, using synthetic data.
+# Hi, I'm Nidhi Mahajan 👋
 
-I work with Python, Java, SQL and REST APIs. I welcome conversations about privacy engineering, database performance and testing sensitive data detection.
+### Senior Software Engineer | Data Privacy & Security
 
-Connect with me on LinkedIn - https://www.linkedin.com/in/nidhi-mahajan-5139a129
+I specialize in enterprise data protection, sensitive data
+discovery, data masking and data governance.
+
+My experience spans software engineering, solution architecture,
+product development and enterprise implementations.
+
+I am passionate about building scalable, privacy-preserving
+solutions and protecting sensitive information in the age
+of Generative AI.
+
+## 🔐 Areas of Expertise
+
+- Sensitive Data Discovery and Classification
+- Static and Dynamic Data Masking
+- Enterprise Data Privacy and Security
+- Data Governance and Metadata Integration
+- Cloud Data Protection
+- Database Performance Optimization
+- Workflow Automation and Orchestration
+
+## 🛠️ Technical Skills
+
+| Category | Technologies |
+|----------|-------------|
+| Languages | Java, Python, SQL, T-SQL |
+| Databases | Oracle, SQL Server, IBM DB2 |
+| Cloud | AWS, Amazon S3 |
+| Integration | REST APIs, Metadata Integration |
+| Data Governance | PK Protect, Alation |
+| Development | Git, Multithreading, Automation |
+
+## 💡 Engineering Experience
+
+- Implemented multithreading for scalable database masking.
+- Developed incremental sensitive data detection capabilities.
+- Designed cloud-based data protection workflows.
+- Integrated data security and metadata governance platforms.
+- Delivered customized enterprise data protection solutions.
+
+## 🌱 Current Interests
+
+- Privacy-Preserving Generative AI
+- Automated PII Detection
+- Context-Aware Data Classification
+- Sensitive Data Protection in LLM Applications
+- Open-Source Data Security Solutions
+
+## 🤝 Collaboration
+
+I welcome opportunities to collaborate on open-source projects,
+technical research and knowledge sharing in data privacy,
+cybersecurity and responsible AI.
+
+## 📫 Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/nidhi-mahajan-5139a129)

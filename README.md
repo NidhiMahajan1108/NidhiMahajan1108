@@ -9,4 +9,4 @@ How can a classifier tell a birth date from an event timestamp when both use the
 
 I work with Python, Java, SQL and REST APIs. I welcome conversations about privacy engineering, database performance and testing sensitive data detection.
 
-Connect with me on LinkedIn
+Connect with me on LinkedIn - https://www.linkedin.com/in/nidhi-mahajan-5139a129
